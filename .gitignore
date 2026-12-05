@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.onnx
+*.onnx.json
+*.wav
+*.pt
+*.pth
+voices/
+piper_iroha/
+CharacterModels/
+data/
+tmp_audio/
+.cache/
